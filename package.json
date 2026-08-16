@@ -1,0 +1,22 @@
+{
+  "name": "proofite-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for your information diet: read your AI-written daily briefing and retune the filter behind it — RSS feeds, newsletters, monitored web searches, topic preferences, read-later queue and podcast.",
+  "type": "module",
+  "bin": { "proofite-mcp": "index.js" },
+  "main": "index.js",
+  "files": ["index.js", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "mcpName": "com.proofite/proofite",
+  "keywords": [
+    "mcp", "model-context-protocol", "mcp-server", "ai", "agent", "claude", "chatgpt",
+    "rss", "rss-reader", "feed", "newsletter", "news", "briefing", "daily-digest",
+    "information-diet", "content-curation", "podcast", "read-later", "personalization",
+    "attention", "news-aggregator", "opml"
+  ],
+  "homepage": "https://proofite.com/mcp",
+  "repository": { "type": "git", "url": "git+https://github.com/hanicker/proofite-mcp.git" },
+  "bugs": { "url": "https://github.com/hanicker/proofite-mcp/issues" },
+  "author": "Nicola Moretti (https://proofite.com)",
+  "license": "MIT"
+}

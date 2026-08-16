@@ -1,0 +1,42 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "com.proofite/proofite",
+  "description": "Read your AI-written daily news briefing and retune the filter behind it: RSS feeds, newsletters, monitored web searches, topic preferences, read-later queue and podcast.",
+  "version": "1.0.0",
+  "websiteUrl": "https://proofite.com/mcp",
+  "repository": {
+    "url": "https://github.com/hanicker/proofite-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://proofite.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <your Proofite API key>, created at https://proofite.com/app/settings → Connections",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "proofite-mcp",
+      "version": "1.0.0",
+      "transport": { "type": "stdio" },
+      "environmentVariables": [
+        {
+          "name": "PROOFITE_API_KEY",
+          "description": "Your Proofite API key, created at https://proofite.com/app/settings → Connections",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
