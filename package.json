@@ -1,6 +1,6 @@
 {
   "name": "proofite-mcp",
-  "version": "1.0.0",
+  "version": "1.4.0",
   "description": "MCP server for your information diet: read your AI-written daily briefing and retune the filter behind it — RSS feeds, newsletters, monitored web searches, topic preferences, read-later queue and podcast.",
   "type": "module",
   "bin": { "proofite-mcp": "index.js" },
