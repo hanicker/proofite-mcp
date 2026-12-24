@@ -1,5 +1,7 @@
 # Proofite MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-hanicker-proofite-mcp-5c745c44/badge.svg)](https://www.tensorblock.co/mcp/servers/github-hanicker-proofite-mcp-5c745c44)
+
 **Give your AI assistant the keys to your information diet.**
 
 [Proofite](https://proofite.com) turns the sources you choose — newsletters, RSS feeds, monitored web searches, saved links — into **one personal briefing every morning**, written by AI and available as a podcast. This MCP server lets any agent read that briefing and, more importantly, **retune the filter behind it**: what gets in, how deep, how technical, how often, and what never appears again.
